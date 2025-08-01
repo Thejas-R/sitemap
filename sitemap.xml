@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- Main Game Page - Highest Priority -->
+  <url>
+    <loc>https://hollywoodguess.xyz/</loc>
+    <lastmod>2025-01-27T12:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <mobile:mobile/>
+    <image:image>
+      <image:loc>https://hollywoodguess.xyz/og-image.jpg</image:loc>
+      <image:title>Hollywood Guess - Free Movie Guessing Game</image:title>
+      <image:caption>Play the ultimate free online movie guessing game</image:caption>
+    </image:image>
+  </url>
+  
+  <!-- About Page - High Priority for Content -->
+  <url>
+    <loc>https://hollywoodguess.xyz/about</loc>
+    <lastmod>2025-01-27T12:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <mobile:mobile/>
+  </url>
+  
+  <!-- Contact Page - Important for User Engagement -->
+  <url>
+    <loc>https://hollywoodguess.xyz/contact</loc>
+    <lastmod>2025-01-27T12:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <mobile:mobile/>
+  </url>
+  
+  <!-- Privacy Policy - Required for AdSense -->
+  <url>
+    <loc>https://hollywoodguess.xyz/privacy</loc>
+    <lastmod>2025-01-27T12:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <mobile:mobile/>
+  </url>
+  
+  <!-- Terms of Service - Required for AdSense -->
+  <url>
+    <loc>https://hollywoodguess.xyz/terms</loc>
+    <lastmod>2025-01-27T12:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <mobile:mobile/>
+  </url>
+  
+</urlset>
